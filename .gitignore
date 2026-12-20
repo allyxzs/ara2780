@@ -1,0 +1,20 @@
+# Local-first field data — never commit cat locations or exports
+*.local.json
+*-export.json
+exports/
+field-notes/
+photos/
+*.gpx
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+.env
+.env.*
